@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nabil Hashem</title>
+<meta name="description" content="Co-founder of MBD. Franchise development and market entry for fashion and F&amp;B brands in Lebanon, Kuwait, Iraq and West Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: dark slate hero with the portrait flush to the bottom edge, a strip of four numbers, then ruled two-column sections. */
+  --ink:#1a2030;
+  --ink-soft:#4b5465;
+  --paper:#f4f5f7;
+  --panel:#ffffff;
+  --slate:#46454b;
+  --line:#d8dbe2;
+  --navy:#1f4670;
+  --brass:#d4ab5f;
+  --font-display:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* top bar */
+.bar{background:var(--slate);color:#fff}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.bar .mark{font-family:var(--font-display);font-weight:600;font-size:19px;letter-spacing:.01em;color:#fff;text-decoration:none}
+.bar nav{display:flex;gap:22px;flex-wrap:wrap}
+.bar nav a{color:#e6e7ec;text-decoration:none;font-size:15px}
+.bar nav a:hover{color:var(--brass)}
+
+/* hero */
+.hero{background:var(--slate);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end}
+.hero-text{padding:56px 0 72px}
+.eyebrow{margin:0 0 18px;color:var(--brass);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+h1{margin:0 0 20px;font-family:var(--font-display);font-weight:700;font-size:clamp(44px,7vw,76px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+.lede{margin:0 0 18px;font-family:var(--font-display);font-size:clamp(21px,2.4vw,27px);line-height:1.35;color:#f1f2f5;max-width:34ch;text-wrap:balance}
+.intro{margin:0 0 30px;max-width:58ch;color:#dcdee6}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--brass)}
+.btn.solid{background:var(--brass);color:#1c1d22}
+.btn.solid:hover{background:#e0bb78}
+.btn.ghost{color:#fff}
+.btn.ghost:hover{background:rgba(212,171,95,.15)}
+.portrait{position:relative;align-self:end;justify-self:end;width:100%;max-width:430px;line-height:0;overflow:hidden}
+.portrait img{width:100%;height:auto;display:block;max-height:600px;object-fit:cover;object-position:top;margin-bottom:-12px}
+.portrait::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,var(--slate) 0%,rgba(70,69,75,0) 26%),linear-gradient(270deg,var(--slate) 0%,rgba(70,69,75,0) 18%),linear-gradient(180deg,var(--slate) 0%,rgba(70,69,75,0) 14%)}
+
+/* numbers strip */
+.numbers{background:var(--panel);border-bottom:1px solid var(--line)}
+.numbers ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.numbers li{padding:30px 24px;border-left:1px solid var(--line)}
+.numbers li:first-child{border-left:0;padding-left:0}
+.num{display:block;font-family:var(--font-display);font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.05;color:var(--navy);font-variant-numeric:tabular-nums}
+.cap{display:block;margin-top:8px;font-size:15px;color:var(--ink-soft);max-width:26ch}
+
+/* sections */
+section.block{padding:72px 0;border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:48px}
+h2{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3vw,34px);line-height:1.15;text-wrap:balance}
+.side-note{margin:12px 0 0;color:var(--ink-soft);font-size:15px;max-width:28ch}
+.now p{margin:0 0 14px;max-width:62ch}
+.now p:last-child{margin-bottom:0}
+.now .lead{font-size:19px;color:var(--ink)}
+
+/* experience */
+.role{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:48px;padding:26px 0;border-top:1px solid var(--line)}
+.role:first-of-type{border-top:0;padding-top:0}
+.when{font-size:15px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.where{display:block;margin-top:4px;font-size:14px}
+.role h3{margin:0 0 2px;font-family:var(--font-display);font-weight:600;font-size:22px;line-height:1.25}
+.org{margin:0 0 10px;color:var(--ink-soft);font-size:16px}
+.role ul{margin:0;padding-left:1.1em}
+.role li{margin:0 0 6px;max-width:64ch}
+.role li::marker{color:var(--brass)}
+.earlier{margin:0;padding:0;list-style:none}
+.earlier li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:48px;padding:14px 0;border-top:1px solid var(--line);margin:0;max-width:none}
+.earlier li:first-child{border-top:0}
+.earlier .t{font-weight:500}
+
+/* education */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.cols h3{margin:0 0 14px;font-family:var(--font-display);font-weight:600;font-size:21px}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:12px 0;border-top:1px solid var(--line)}
+.list li:first-child{border-top:0;padding-top:0}
+.list .y{display:block;font-size:14px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.list .t{font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:6px 12px;background:var(--panel);border:1px solid var(--line);border-radius:3px;font-size:15px}
+
+/* contact */
+.contact{background:var(--slate);color:#fff;padding:72px 0}
+.contact .split{align-items:start}
+.contact h2{color:#fff}
+.contact .side-note{color:#d3d5dd}
+.rows{display:grid;gap:0}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .k{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.row .v{font-family:var(--font-display);font-size:clamp(19px,2.4vw,26px);word-break:break-word}
+.row a{color:#fff}
+.copy{background:transparent;border:1.5px solid rgba(255,255,255,.5);color:#fff;padding:8px 14px;border-radius:3px;font:inherit;font-size:14px;cursor:pointer}
+.copy:hover{border-color:var(--brass);color:var(--brass)}
+.foot{background:#2f2f34;color:#b9bbc4;font-size:14px;padding:20px 0}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;gap:0}
+  .hero-text{padding:40px 0 32px}
+  .portrait{justify-self:center;max-width:340px}
+  .numbers ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .numbers li{border-left:0;padding:22px 16px 22px 0;border-top:1px solid var(--line)}
+  .numbers li:nth-child(-n+2){border-top:0}
+  .numbers li:nth-child(even){border-left:1px solid var(--line);padding-left:20px}
+  .split,.role,.earlier li,.cols{grid-template-columns:1fr;gap:12px}
+  .cols{gap:36px}
+  section.block{padding:52px 0}
+  .contact{padding:52px 0}
+  .row{grid-template-columns:1fr auto;gap:6px 12px}
+  .row .k{grid-column:1 / -1}
+}
+@media (max-width:420px){
+  .wrap{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top">Nabil Hashem</a>
+    <nav aria-label="Sections">
+      <a href="#now">Current work</a>
+      <a href="#experience">Experience</a>
+      <a href="#service">Public service</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="name">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Co-Founder, MBD | BD &amp; Franchise Experts</p>
+        <h1 id="name">Nabil Hashem</h1>
+        <p class="lede">Franchise development and market entry for fashion and F&amp;B brands, and for the investors and family capital behind them.</p>
+        <p class="intro">I have run a fashion retail company, led a solar energy business as CEO, and now advise brand owners and investors on franchise structures in Lebanon, Kuwait, Iraq and West Africa. MBD is also the commercial partner of Autommerce in MENA. My career in sales, marketing and operations started in 1995.</p>
+        <div class="cta">
+          <a class="btn solid" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#experience">See the record</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="nabil-hashem.jpg" width="1080" height="1255" alt="Portrait of Nabil Hashem in a dark suit and navy tie">
+      </div>
+    </div>
+  </section>
+
+  <section class="numbers" aria-label="Results from the CV">
+    <div class="wrap">
+      <ul>
+        <li><span class="num">6+</span><span class="cap">franchise and B2B market-entry mandates, fashion and F&amp;B</span></li>
+        <li><span class="num">$1M to $5M</span><span class="cap">investment tickets structured for master franchise and multi-unit rollouts</span></li>
+        <li><span class="num">$650K to $4M+</span><span class="cap">sales growth at Mega Sport as Managing Director</span></li>
+        <li><span class="num">9</span><span class="cap">retail shops opened across Lebanon</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="now" aria-labelledby="now-h">
+    <div class="wrap split">
+      <div>
+        <h2 id="now-h">Current work</h2>
+        <p class="side-note">MBD, since February 2025</p>
+      </div>
+      <div class="now">
+        <p class="lead">MBD is a boutique advisory firm that supports international brands, investors and family capital with market entry, franchise development, partner selection and structured expansion across the MEA region and select emerging markets. I co-founded it and lead sales and client advisory.</p>
+        <p>Mandates so far cover fashion and F&amp;B in Lebanon, Kuwait, Iraq and West Africa. I structure master franchise and multi-unit rollout models that fit regional scale and the return targets of the investors behind them.</p>
+        <p>Each mandate comes with a market feasibility study, a financial model and a go-to-market plan. I lead the negotiations with international brand owners and regional investors at C-level, and I bring capital, operators and brands together around disciplined growth plans.</p>
+        <h3 style="margin:34px 0 10px;font-family:var(--font-display);font-weight:600;font-size:23px">Autommerce</h3>
+        <p>MBD is the commercial partner of Autommerce, an AI operating system for ecommerce product data. It covers catalog intelligence, visual intelligence, store operations and SEO growth for online stores. We develop markets across the region and identify the right prospects for it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="split" style="margin-bottom:36px">
+        <div><h2 id="exp-h">Experience</h2></div>
+        <p style="margin:0;color:var(--ink-soft);max-width:60ch">Roles in reverse order. Some positions ran in parallel, so their dates overlap. Figures are the results I recorded in each job.</p>
+      </div>
+
+      <article class="role">
+        <div class="when">Feb 2025 to present<span class="where">Lebanon</span></div>
+        <div>
+          <h3>Co-Founder</h3>
+          <p class="org">MBD | BD &amp; Franchise Experts</p>
+          <ul>
+            <li>Led 6+ franchise and B2B market-entry mandates across fashion and F&amp;B in Lebanon, Kuwait, Iraq and West Africa.</li>
+            <li>Structured master franchise and multi-unit rollout models with USD 1M to 5M investment tickets, in line with regional scalability and investor return targets.</li>
+            <li>Delivered market feasibility studies, financial models and go-to-market strategies, and led C-level negotiations with international brand owners and regional investors.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jan 2026 to present<span class="where">MENA region</span></div>
+        <div>
+          <h3>Commercial partner</h3>
+          <p class="org">MBD for Autommerce, AI operating system for ecommerce product data</p>
+          <ul>
+            <li>Develop markets across MENA for a platform that completes, ranks and recommends product listings for search engines and AI assistants.</li>
+            <li>Identify and qualify the right prospects among retail groups and brand owners.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Oct 2024 to Jan 2025<span class="where">Beirut</span></div>
+        <div>
+          <h3>Business Developer</h3>
+          <p class="org">ACE / Metropolitan Life Insurance</p>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Dec 2022 to Sep 2023<span class="where">Berlin and Lebanon</span></div>
+        <div>
+          <h3>Chief Executive Officer</h3>
+          <p class="org">IONTECH, solar energy equipment supplier under Germany's G-Brands Group</p>
+          <ul>
+            <li>Led market entry strategy and brand positioning in Lebanon's renewable energy market.</li>
+            <li>Set strategic direction, ran budgeting and forecasting, reported to the Board of Directors and built the working culture.</li>
+            <li>Raised revenue by 19% by widening the customer base, increasing sales and launching new products and services.</li>
+            <li>Raised profitability by 3% through lower costs and better efficiency.</li>
+            <li>Brought in 20% more investment, which funded new projects and expansion.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jan 2021 to Nov 2022<span class="where">Tbilisi</span></div>
+        <div>
+          <h3>Business and Financial Advisor</h3>
+          <p class="org">Georgia Global Trading &amp; Services</p>
+          <ul>
+            <li>Advised more than 29 businesses and entrepreneurs across Georgia and the Arab world, with analysis and practical solutions.</li>
+            <li>Helped scale EV startups and increased supermarket sales by 40%.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jun 2018 to Mar 2021<span class="where">Beirut</span></div>
+        <div>
+          <h3>Business Developer</h3>
+          <p class="org">ACE / Metropolitan Life Insurance</p>
+          <ul>
+            <li>Grew unit sales by 48% in three years and earned bonuses for hitting targets.</li>
+            <li>Gave advanced sales presentations, and trained, coached and positioned sales consultants.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jun 2017 to May 2018<span class="where">Lebanon, part time</span></div>
+        <div>
+          <h3>Head of Projects Consultancy</h3>
+          <p class="org">GP Stellar, green energy</p>
+          <ul>
+            <li>Lifted interest among prospected leads from 12% to 44%.</li>
+            <li>Closed deals with municipalities, factories and farms within 60 days of first contact.</li>
+            <li>Ran market SWOT analyses and data gathering, and helped prepare and present offers.</li>
+            <li>Worked with the electricity utility and the energy ministry on project feasibility studies, judged on payback period, NPV and IRR.</li>
+            <li>Coordinated with UNDP and the European Union on green energy grant programs for municipal, medical, education, agricultural and industrial sites.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jan 2011 to Jun 2013<span class="where">Erbil, Iraq</span></div>
+        <div>
+          <h3>Mall Leasing Consultant</h3>
+          <p class="org">Managing Development Contracting (Airport Mall, Royal Mall, Majidi Mall)</p>
+          <ul>
+            <li>Listed vacancies on the relevant platforms, scouted prospective lessees and led site tours.</li>
+            <li>Drafted and signed detailed lease agreements and prepared snag lists with lessees.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">May 2008 to Apr 2017<span class="where">Lebanon</span></div>
+        <div>
+          <h3>Managing Director</h3>
+          <p class="org">Mega Sport Co., fashion retail</p>
+          <ul>
+            <li>Grew sales from $650,000 to over $4 million during my time as Managing Director, and led more than 75 employees in the final year.</li>
+            <li>Opened 9 retail shops across Lebanon and supervised the fit-out of 7 stores.</li>
+            <li>Franchised several international fashion brands into Lebanon at the same time: Nautica, Colin's, Tudors, Polaris and Spiderman.</li>
+            <li>Controlled the company budget for 9 years in a row and cut staffing and operating costs by 12%.</li>
+            <li>Financed two projects with major banks, with high return on investment.</li>
+            <li>Built the management team and coached brand, area and store managers.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Feb 1997 to Apr 2008<span class="where">Lebanon</span></div>
+        <div>
+          <h3>Sales and Marketing Manager</h3>
+          <p class="org">Mega Sport Co., fashion retail</p>
+          <ul>
+            <li>Raised sales by 18% in the first 9 months with above-the-line and below-the-line marketing.</li>
+            <li>Grew the customer base by 45% through service and word of mouth.</li>
+            <li>Closed the company's largest sale, $63,000, in a single day.</li>
+            <li>Trained 55 retail sales associates over two years.</li>
+          </ul>
+        </div>
+      </article>
+
+      <ul class="earlier" aria-label="Earlier roles">
+        <li><div class="when">Jan 1996 to Jan 1997</div><div><span class="t">Assistant Marketing Manager</span>, KLM Airlines, Lebanon</div></li>
+        <li><div class="when">Jan 1995 to Dec 1995</div><div><span class="t">Sales Supervisor</span>, Maytag Home Appliances, Lebanon</div></li>
+        <li><div class="when">Jun 1991 to Jan 1995</div><div><span class="t">Salesman, part time</span>, Hashem Trd. &amp; Ind. Footwear, the family business</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="service" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="split" style="margin-bottom:36px">
+        <div><h2 id="svc-h">Public service</h2></div>
+        <p style="margin:0;color:var(--ink-soft);max-width:60ch">Work for a municipality and for relief efforts in Lebanon.</p>
+      </div>
+
+      <article class="role">
+        <div class="when">Apr 2017 to Dec 2017<span class="where">Nabatieh</span></div>
+        <div>
+          <h3>Procurement Specialist</h3>
+          <p class="org">Municipality of Nabatieh</p>
+          <ul>
+            <li>Prepared fuel oil studies and closed supply deals on the municipality's behalf with a major supplier. Costs fell by 23%, leakages dropped and deliveries stayed on schedule.</li>
+            <li>The project set out to light the city and end the private generator owners' monopoly, as their prices were too high. Residents' invoices dropped by as much as 45%.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jul 2006 to Sep 2006<span class="where">South Lebanon</span></div>
+        <div>
+          <h3>Logistic Officer</h3>
+          <p class="org">Red Cross Blood Services</p>
+          <ul>
+            <li>Helped supply donations, food, water, shelter and medical equipment to refugees from the south during the July 2006 war.</li>
+            <li>Led NGOs to villages and municipalities after the war, and secured warehouses and offices for them.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="education" aria-labelledby="edu-h">
+    <div class="wrap">
+      <div class="split" style="margin-bottom:36px">
+        <div><h2 id="edu-h">Education and training</h2></div>
+        <p style="margin:0;color:var(--ink-soft);max-width:60ch">Fluent in English and Arabic.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Education</h3>
+          <ul class="list">
+            <li><span class="y">1995 to 2000</span><span class="t">MBA</span>, Lebanese American University</li>
+            <li><span class="y">1992 to 1995</span><span class="t">BS in Marketing</span>, Lebanese American University</li>
+            <li><span class="y">2000 to 2001</span><span class="t">Doctorate (DBA), not completed</span>, Holy Spirit University of Kaslik. Courses in finance and economics.</li>
+            <li><span class="y">2002 to 2003</span><span class="t">Military service</span>, Lieutenant in the Lebanese Army, with distinction</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Selected training</h3>
+          <ul class="list">
+            <li><span class="y">2021</span>Blockchain Ecosystem Consultancy Course, LADT Beirut</li>
+            <li><span class="y">2021</span>Financial market trade for beginners, CFI Beirut</li>
+            <li><span class="y">2014</span>Inbound Marketing, Colin's Turkey</li>
+            <li><span class="y">2012</span>Brand Positioning, Colin's Turkey</li>
+            <li><span class="y">2006</span>Advanced Retail Sales Techniques and Sales Psychology, LAU</li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top:44px">
+        <h3 style="margin:0 0 14px;font-family:var(--font-display);font-weight:600;font-size:21px">Skills and tools</h3>
+        <ul class="chips">
+          <li>Planning and forecasting</li>
+          <li>Negotiation</li>
+          <li>High-pressure situations</li>
+          <li>Multi-faceted business operations</li>
+          <li>Excel</li>
+          <li>PowerPoint</li>
+          <li>Word</li>
+          <li>Wrike</li>
+          <li>Stata 15</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap split">
+      <div>
+        <h2 id="contact-h">Contact</h2>
+        <p class="side-note">For franchise mandates, brand entry into the region and investor introductions.</p>
+      </div>
+      <div class="rows">
+        <div class="row">
+          <span class="k">Email</span>
+          <span class="v" id="email">nabil.a.hashem74@gmail.com</span>
+          <button class="copy" type="button" data-copy="nabil.a.hashem74@gmail.com" aria-label="Copy email address">Copy</button>
+        </div>
+        <div class="row">
+          <span class="k">LinkedIn</span>
+          <span class="v"><a href="https://www.linkedin.com/in/nabil-hashem-profile">linkedin.com/in/nabil-hashem-profile</a></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">Nabil Hashem, Lebanon. Updated November 2026.</div>
+</footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('.copy');
+  Array.prototype.forEach.call(buttons, function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      var done = function(ok){
+        var old = btn.textContent;
+        btn.textContent = ok ? 'Copied' : 'Select the text';
+        setTimeout(function(){ btn.textContent = old; }, 1600);
+      };
+      try {
+        navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+      } catch (e) { done(false); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
